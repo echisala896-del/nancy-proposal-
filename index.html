@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Nancy ❤️</title>
+
+<style>
+body{
+    text-align:center;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(to right, #ffb6d9, #ffc0cb);
+    height:100vh;
+    overflow:hidden;
+}
+
+h1{
+    color:white;
+    font-size:45px;
+    margin-top:120px;
+}
+
+p{
+    color:white;
+    font-size:22px;
+}
+
+button{
+    font-size:20px;
+    padding:12px 30px;
+    margin:20px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+#yes{
+    background-color:#ff1493;
+    color:white;
+}
+
+#no{
+    background-color:white;
+    color:#ff1493;
+    position:absolute;
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    font-size:20px;
+    animation:float 6s infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    100%{transform:translateY(-800px);}
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Nancy Mutabi ❤️</h1>
+
+<p>My sweet girl......
+Getting to know you has been a really amazing experience, I had no idea that I was going a girl like you. When I saw you for the first time in class I knew that you are my type like a 100%, we started chilling together and from our interactions I started to like you even more. I gathered to courage and asked you to be my valentine in the most random way, that Friday was the best actually. 
+When i finally made my move and we started talking your personality just stood out and I knew that your the one I want to be with. These past weeks have been amazing and I definitely want to be in your life, your vulnerability around me is something to admire. I appreciate you opening up to me and being yourself around me, you my dear are a really beautiful girl and no one should ever tell you otherwise. When i'm around you i'm free and i don't have to pretend to be someone i'm not, they way you look at me, talk to me and always show up regardless is something admireable.
+I want to be with you my sweet girl because what i feel for you is strong and rea, i'm willing to be patient with you, stand by you no matter what and always show up for you. I want to be with you when your fine and when you aren't..</p>
+<p>So I have one important question...</p>
+
+<h1>Will you be my girlfriend?</h1>
+
+<button id="yes" onclick="yesAnswer()">YES ❤️</button>
+<button id="no" onmouseover="moveButton()">NO</button>
+
+<script>
+
+function yesAnswer(){
+document.body.innerHTML =
+"<h1>❤️ Nancy Mutabi ❤️</h1><h2>You just made Emmanuel Chisala the happiest person alive!</h2>";
+}
+
+function moveButton(){
+var x = Math.random()*600;
+var y = Math.random()*400;
+
+document.getElementById("no").style.left = x + "px";
+document.getElementById("no").style.top = y + "px";
+}
+
+function createHeart(){
+var heart = document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left = Math.random()*100+"vw";
+heart.style.top = "100vh";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
